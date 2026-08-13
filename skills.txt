@@ -1,0 +1,12 @@
+aws
+database
+deeplearning
+excel
+linux
+ml
+oracle
+powerbi
+python
+spark
+sql
+statistics
